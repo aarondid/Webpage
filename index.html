@@ -1,99 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AJ Cleanz</title>
-  <meta name="description" content="House washing, driveways, and roofs. Same-week pressure washing with a free quote.">
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" href="images/flaticon-wash-icon.png">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@400;500;600&display=swap">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Webpage</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="?page=1#top">AJ Cleanz</a>
-      <input class="nav-check" type="checkbox" id="nav-check">
-      <label class="menu-btn" for="nav-check">Menu</label>
-      <nav class="nav" aria-label="Primary">
-        <a href="?page=1#services">Services</a>
-        <a href="?page=1#work">Our work</a>
-        <a href="?page=1#about">About</a>
-        <a href="?page=1#quote">Contact</a>
-        <a class="btn nav-cta" href="?page=1#quote">Get a quote</a>
-      </nav>
-      <a class="btn header-cta" href="?page=1#quote">Get a quote</a>
-    </div>
-  </header>
+    <header>
+        <a class="logo" href="index.html">Logo</a>
+        <nav>
+            <a href="index.html">Link one</a>
+            <a href="page2.html">Link two</a>
+            <a href="page3.html">Link three</a>
+            <a href="#footer">Link four</a>
+            <a class="button" href="#signup">Button</a>
+        </nav>
+    </header>
 
-  <main id="top">
-    <div id="home">
-      <section class="wrap hero">
-        <img class="hero-photo" src="images/drivewaywash.jpg" alt="A driveway being pressure washed in front of a single-story house">
-        <div>
-          <p class="eyebrow">Exterior cleaning</p>
-          <h1>AJ Cleanz</h1>
-          <p class="lede" id="about">We clean houses, driveways, and roofs all over the city.</p>
-          <div class="actions">
-            <a class="btn" href="#quote">Get a quote</a>
-            <a class="btn ghost" href="#services">See services</a>
-          </div>
-        </div>
-      </section>
+    <main>
+        <!-- First section -->
+        <section class="hero">
+            <div class="placeholder large-box" aria-hidden="true"></div>
+            <div>
+                <h1>Lorem ipsum<br>dolor sit amet</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+                <a class="button" href="page2.html">Button</a>
+                <a class="button outline" href="page3.html">Button</a>
+            </div>
+        </section>
 
-      <section class="wrap" id="services" aria-labelledby="services-title">
-        <h2 class="section-label" id="services-title">What we clean</h2>
-        <div class="services" id="work">
-          <article class="card" id="house">
-            <img src="images/exteriorwallwash.jpg" alt="Stucco wall being rinsed clean">
-            <h2>House washing</h2>
-            <p>Gentle cleaning that removes mold, salt, and dirt without damaging paint or stucco.</p>
-            <details>
-              <summary>Read more</summary>
-              <p>We keep the pressure low on siding and rinse from the top so windows and plants stay out of the spray.</p>
-            </details>
-          </article>
-          <article class="card" id="driveways">
-            <img src="images/pathwaywash.jpg" alt="Concrete driveway being pressure washed">
-            <h2>Driveways and walks</h2>
-            <p>Oil, rust, and tire marks come off concrete so the front of the house looks finished again.</p>
-            <details>
-              <summary>Read more</summary>
-              <p>Clean the main area with a surface cleaner, use a spray nozzle for the edges, and keep water out of the garage.</p>
-            </details>
-          </article>
-          <article class="card" id="roofs">
-            <img src="images/roofclean.jpg" alt="Roof being rinsed under a clear sky">
-            <h2>Roofs and gutters</h2>
-            <p>Gently wash away black marks and clean clogged gutters without damaging the roof.</p>
-            <details>
-              <summary>Read more</summary>
-              <p>We clean along the roof edges and check the drain pipes to make sure water flows away from the house.</p>
-            </details>
-          </article>
-        </div>
-      </section>
+        <!-- Sign up form and table placeholder -->
+        <section class="middle">
+            <div class="signup" id="signup">
+                <h2>Sign up form</h2>
+                <form>
+                    <input type="text" placeholder="Username" aria-label="Username">
+                    <input type="email" placeholder="Email" aria-label="Email">
+                    <input type="password" placeholder="Password" aria-label="Password">
+                    <button type="button">Sign up</button>
+                </form>
+                <p class="small-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="table-placeholder">Table Placeholder</div>
+        </section>
 
-      <section class="wrap quote" id="quote" aria-labelledby="quote-title">
-        <div>
-          <p class="eyebrow">Free estimate</p>
-          <h2 id="quote-title">Tell us what needs washing.</h2>
-          <p>Please fill out the information below. We will reply with a time and a price as soon as possible.</p>
-        </div>
-        <div>
-          <p class="thanks" id="sent">Thank You. We will try to get back to you as soon as possible.</p>
-          <form class="fields" action="#sent" method="get">
-            <label>Name<input name="name" required autocomplete="name"></label>
-            <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
-            <label class="wide">What should we clean?<textarea name="job" required placeholder="Driveway, house, roof…"></textarea></label>
-            <button class="btn" type="submit">Request a quote</button>
-          </form>
-        </div>
-      </section>
+        <!-- Three columns -->
+        <section class="columns">
+            <article>
+                <div class="placeholder small-box" aria-hidden="true"></div>
+                <h3>Lorem ipsum dolor sit</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <a href="page2.html">Read more</a>
+            </article>
+            <article>
+                <div class="placeholder small-box" aria-hidden="true"></div>
+                <h3>Lorem ipsum dolor sit</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <a href="page3.html">Read more</a>
+            </article>
+            <article>
+                <div class="placeholder small-box" aria-hidden="true"></div>
+                <h3>Lorem ipsum dolor sit</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <a href="page2.html">Read more</a>
+            </article>
+        </section>
+    </main>
 
-      <section class="wrap legal" id="privacy">
-        <h2>Privacy Policy</h2>
-     
-  </script>
+    <footer id="footer">
+        <div class="footer-top">
+            <a class="logo" href="index.html">Logo</a>
+            <nav>
+                <a href="index.html">Link one</a>
+                <a href="page2.html">Link two</a>
+                <a href="page3.html">Link three</a>
+                <a href="#footer">Link four</a>
+            </nav>
+            <div class="footer-boxes" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <p class="small-text">Lorem ipsum dolor sit amet. &nbsp; Lorem ipsum &nbsp; Dolor sit amet.</p>
+    </footer>
 </body>
 </html>
